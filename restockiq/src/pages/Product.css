@@ -1,0 +1,29 @@
+.product-container {
+  width: 350px;
+  margin: 60px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-container input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.product-container button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.product-card {
+  margin-top: 15px;
+  padding: 10px;
+  background: #f3f4f6;
+}

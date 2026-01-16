@@ -1,0 +1,31 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+}
+
+.logo {
+  margin: 0;
+}
+
+.login-btn {
+  padding: 8px 16px;
+  background: white;
+  color: #764ba2;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background: #f1f1f1;
+}
+
+.content {
+  text-align: center;
+  margin-top: 100px;
+}
